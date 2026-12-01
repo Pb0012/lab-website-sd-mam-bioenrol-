@@ -15,7 +15,7 @@ const projects = [
     description: "Sponsored by Department of Biotechnology (DBT), Ministry of Science & Technology, Govt. of India. Developing an integrated pilot-scale platform for bio-regenerative CO₂ sequestration and lycopene pigment production from Dunaliella salina.",
     status: "Ongoing (DBT)",
     agency: "DBT, Ministry of Science & Technology, Govt. of India",
-    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "/images/lab/microalgal-culture-racks.jpg",
     featured: true
   },
   {
@@ -24,7 +24,7 @@ const projects = [
     description: "Funded under the prestigious IMPRINT scheme (Ministry of Education / DST-SERB, Govt. of India). Successfully developed microalgae and bacterial consortia for treating steel effluents while assessing residual algal biomass for biofuel applications.",
     status: "Completed (IMPRINT)",
     agency: "IMPRINT (MoE / SERB-DST, Govt. of India)",
-    image: "https://images.unsplash.com/photo-1574689049597-7e6f47385d88?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "/images/lab/labx-algal-incubator-exterior.jpg",
     featured: true
   },
   {
@@ -33,7 +33,7 @@ const projects = [
     description: "Sponsored by the Indian Institute of Chemical Engineers (IIChE). Investigating integrated physical-chemical adsorption and microbial bioreactor frameworks for complex coke-oven effluent detoxification.",
     status: "Completed (IIChE)",
     agency: "Indian Institute of Chemical Engineers (IIChE)",
-    image: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "/images/lab/algal-flask-dense-culture.jpg",
     featured: false
   },
   {
@@ -42,7 +42,7 @@ const projects = [
     description: "Sponsored by Department of Science and Technology (DST), Govt. of India. Developing an integrated dual-purpose approach for cyanide decontamination from coke-oven wastewater and biological CO₂ sequestration from waste gas.",
     status: "Completed (DST)",
     agency: "DST, Govt. of India",
-    image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "/images/lab/algal-consortia-flasks-plates.jpg",
     featured: false
   },
   {
@@ -51,7 +51,7 @@ const projects = [
     description: "Funded by Department of Science and Technology, Government of West Bengal. Designing scalable low-cost adsorbent beds to abate high fluoride concentrations from rural drinking water aquifers.",
     status: "Completed (DST-WB)",
     agency: "DST, Government of West Bengal",
-    image: "https://images.unsplash.com/photo-1582719471384-894fbb16e074?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "/images/lab/metrohm-ion-chromatography.jpg",
     featured: false
   },
   {
@@ -60,7 +60,7 @@ const projects = [
     description: "Sponsored by Department of Science and Technology (DST), Govt. of India. Formulating charred sawdust, citrus peel waste, and carbonaceous matrices for liquid-phase mercury and toxic pollutant capture for industrial waste management.",
     status: "Completed (DST)",
     agency: "DST, Govt. of India",
-    image: "https://images.unsplash.com/photo-1614935151651-0bea6508abb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    image: "/images/lab/ultrasonication-equipment.jpg",
     featured: false
   }
 ];

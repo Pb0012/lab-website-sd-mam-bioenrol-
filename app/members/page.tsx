@@ -25,14 +25,14 @@ export interface Member {
 const membersData: Member[] = [
   // Postdoctoral Fellow (1)
   {
-    name: "Dr. Abhijit Mahana",
-    role: "Post Doctoral Fellow",
+    name: "Dr. Abhijeet Mahana",
+    role: "Postdoctoral Fellow",
     category: "postdoc",
-    degree: "National Postdoctoral Fellowship (NPDF), ANRF",
+    degree: "National Postdoctoral Fellow (NPDF), ANRF",
     topic: "Advanced Environmental Biotechnology & Biochemical Reaction Engineering",
     status: "Postdoctoral Fellow",
     fellowship: "NPDF (ANRF)",
-    image: "/images/members/abhijit-mahana.jpg",
+    image: "/images/members/abhijeet-mahana.jpg",
     imagePosition: "object-[center_12%]",
   },
 

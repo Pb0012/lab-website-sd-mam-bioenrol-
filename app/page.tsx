@@ -11,37 +11,37 @@ const research = [
     n: "01", title: "Algal Biotechnology",
     desc: "Algal cultivation, growth kinetics, biomass productivity, photobiology and nutrient optimization.",
     icon: Sprout, href: "/research",
-    image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=85",
+    image: "/images/lab/borosil-algal-flasks-row.jpg",
   },
   {
     n: "02", title: "Bacterial Systems",
     desc: "Bacterial growth, microbial metabolism, biodegradation and algal–bacterial interactions.",
     icon: Dna, href: "/research",
-    image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=85",
+    image: "/images/lab/algal-petri-plates-illuminated.jpg",
   },
   {
     n: "03", title: "Bioprocess Engineering",
     desc: "Bioreactor design, mass transfer, process development, optimization and scale-up.",
     icon: FlaskConical, href: "/research",
-    image: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=900&q=85",
+    image: "/images/lab/large-scale-photobioreactor.jpg",
   },
   {
     n: "04", title: "Environmental Biotechnology",
     desc: "Phycoremediation, wastewater treatment, nutrient recovery and pollutant removal.",
     icon: Droplets, href: "/research",
-    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=85",
+    image: "/images/lab/algal-flask-dense-culture.jpg",
   },
   {
     n: "05", title: "Bioproducts",
     desc: "Biomass valorization, biochemical extraction, and the development of value-added green bioproducts.",
     icon: Leaf, href: "/research",
-    image: "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=900&q=85",
+    image: "/images/lab/microalgal-flask-closeup-sample.jpg",
   },
   {
     n: "06", title: "Emerging Pollutants",
     desc: "Degradation and mitigation of recalcitrant emerging contaminants, micropollutants, and toxic industrial effluents.",
     icon: Waves, href: "/research",
-    image: "https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&w=900&q=85",
+    image: "/images/lab/algal-consortia-flasks-plates.jpg",
   },
 ];
 
@@ -272,8 +272,8 @@ export default function Home() {
         <div className="overflow-hidden rounded-[1.75rem] glossy-card glossy-sheen glossy-glow hover-glow backdrop-blur-2xl">
           <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
             <div className="relative min-h-[260px] overflow-hidden bg-emerald-900">
-              <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=1200&q=85" alt="Bioprocess research equipment" className="absolute inset-0 h-full w-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#062f25]/60 to-transparent" />
+              <img src="/images/lab/algal-incubator-open-chambers.jpg" alt="BIOENROL illuminated algal incubator housing phycoremediation batch cultures" className="absolute inset-0 h-full w-full object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#062f25]/65 to-transparent" />
               <span className="absolute bottom-5 left-5 rounded-full border border-white/40 bg-white/20 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur-md shadow-sm">IMPRINT Completed Project</span>
             </div>
             <div className="p-7 sm:p-10 lg:p-12">
@@ -305,11 +305,22 @@ export default function Home() {
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-800 dark:text-emerald-400">Research infrastructure</p>
             <h2 className="mt-2 text-2xl font-semibold text-[#123d32] dark:text-white sm:text-3xl">Laboratory facilities</h2>
-            <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-slate-300 sm:text-base">Discover the advanced photobioreactors, analytical instrumentation, and computational modeling resources that empower the laboratory’s cutting-edge environmental bioprocess research.</p>
-            <div className="mt-5 overflow-hidden rounded-2xl border border-white dark:border-slate-800 shadow-lg">
-              <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1000&q=85" alt="Research laboratory interior" className="h-48 w-full object-cover" />
+            <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-slate-300 sm:text-base">Discover the illuminated algal incubators, analytical instrumentation, and experimental cultivation setups that empower BIOENROL’s cutting-edge environmental bioprocess research.</p>
+            <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div className="overflow-hidden rounded-xl border border-white dark:border-slate-800 shadow-md aspect-[4/3]">
+                <img src="/images/lab/labx-algal-incubator-exterior.jpg" alt="LAB-X Algal Incubator at BIOENROL" className="h-full w-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+              <div className="overflow-hidden rounded-xl border border-white dark:border-slate-800 shadow-md aspect-[4/3]">
+                <img src="/images/lab/thermo-ice3000-aas.jpg" alt="Thermo Scientific iCE 3000 Series Atomic Absorption Spectrometer" className="h-full w-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+              <div className="overflow-hidden rounded-xl border border-white dark:border-slate-800 shadow-md aspect-[4/3]">
+                <img src="/images/lab/remi-r24-centrifuge.jpg" alt="REMI R-24 Research Centrifuge" className="h-full w-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+              <div className="overflow-hidden rounded-xl border border-white dark:border-slate-800 shadow-md aspect-[4/3]">
+                <img src="/images/lab/analytical-balance-wensar.jpg" alt="WENSAR MAB250 Analytical Balance" className="h-full w-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
             </div>
-            <Link href="/facilities" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-emerald-800 dark:text-emerald-400 hover:text-emerald-950 dark:hover:text-emerald-300">Explore facilities <ArrowRight size={15} /></Link>
+            <Link href="/facilities" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-emerald-800 dark:text-emerald-400 hover:text-emerald-950 dark:hover:text-emerald-300">Explore facilities &amp; gallery <ArrowRight size={15} /></Link>
           </div>
         </div>
       </section>
